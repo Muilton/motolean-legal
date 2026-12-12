@@ -1,8 +1,8 @@
-# MotoLean: Corner Coach — legal & support pages
+# MotoLean: Corner Coach — old address of the support pages
 
-Public pages for the iOS app **MotoLean: Corner Coach**, served with GitHub Pages:
+The support page and the privacy policy now live on the official website:
 
-- Support: `index.html`
-- Privacy Policy: `privacy.html`
+- Support: https://motolean.app/support/
+- Privacy Policy: https://motolean.app/privacy/
 
-Contact: muilton.apps@gmail.com
+The pages here only redirect the old addresses (`muilton.github.io/motolean-legal/`, `…/privacy.html`) there, so links in older app versions and on the App Store keep working. Edit the pages in `Muilton/motolean-site`.
